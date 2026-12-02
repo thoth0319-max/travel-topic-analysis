@@ -1,0 +1,12 @@
+gensim
+jupyterlab
+kiwipiepy
+matplotlib
+numpy
+pandas
+pyLDAvis
+scikit-learn
+selenium
+tqdm
+webdriver-manager
+wordcloud
